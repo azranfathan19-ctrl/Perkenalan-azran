@@ -1,0 +1,214 @@
+ <!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perkenalan - Azran Fathan Nasution</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .card {
+            max-width: 800px;
+            width: 100%;
+            background-color: white;
+            border-radius: 25px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 30px;
+            text-align: center;
+            color: white;
+        }
+
+        .header h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .nim {
+            font-size: 18px;
+            opacity: 0.9;
+            letter-spacing: 1px;
+        }
+
+        .content {
+            padding: 30px;
+        }
+
+        .profile-section {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-bottom: 30px;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .image-container {
+            flex: 1;
+            min-width: 200px;
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 100%;
+            max-width: 250px;
+            height: auto;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            object-fit: cover;
+            border: 4px solid #667eea;
+            transition: transform 0.3s ease;
+        }
+
+        .profile-img:hover {
+            transform: scale(1.02);
+        }
+
+        .info {
+            flex: 2;
+            min-width: 250px;
+        }
+
+        .info-item {
+            margin-bottom: 15px;
+            padding: 10px;
+            background: #f8f9fa;
+            border-radius: 12px;
+            border-left: 4px solid #667eea;
+        }
+
+        .info-label {
+            font-weight: bold;
+            color: #667eea;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .info-value {
+            font-size: 18px;
+            color: #333;
+            margin-top: 5px;
+        }
+
+        .alasan {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 20px;
+            margin-top: 20px;
+        }
+
+        .alasan h3 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 22px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .alasan p {
+            line-height: 1.8;
+            color: #555;
+            text-align: justify;
+            margin-bottom: 12px;
+        }
+
+        .footer {
+            background: #f1f3f4;
+            padding: 15px;
+            text-align: center;
+            color: #777;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            .header h1 {
+                font-size: 22px;
+            }
+            .content {
+                padding: 20px;
+            }
+            .info-value {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="header">
+            <h1>✨ Perkenalan Diri ✨</h1>
+            <div class="nim">Mahasiswa Bisnis Digital</div>
+        </div>
+
+        <div class="content">
+            <div class="profile-section">
+                <div class="image-container">
+                    <!-- Gambar placeholder (ganti dengan URL gambar kamu sendiri) -->
+                    <img src="WhatsApp Image 2026-04-14 at 14.47.17.jpeg" alt="Foto Azran Fathan Nasution" class="profile-img">
+                    <p style="margin-top: 10px; font-size: 12px; color: #888;">Foto Profil</p>
+                </div>
+                <div class="info">
+                    <div class="info-item">
+                        <div class="info-label">Nama Lengkap</div>
+                        <div class="info-value">Azran Fathan Nasution</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">NIM</div>
+                        <div class="info-value">7243250008</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Jurusan</div>
+                        <div class="info-value">Bisnis Digital (S1)</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Universitas</div>
+                        <div class="info-value">Universitas Negeri Medan (UNIMED)</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="alasan">
+                <h3>
+                    📌 Mengapa Saya Memilih Jurusan Bisnis Digital?
+                </h3>
+                <p>Assalamu'alaikum Warahmatullahi Wabarakatuh, perkenalkan nama saya <strong>Azran Fathan Nasution</strong> dengan NIM <strong>7243250008</strong>. Saya memilih jurusan <strong>Bisnis Digital</strong> karena saya melihat bahwa era digital saat ini telah mengubah seluruh aspek kehidupan, terutama dalam dunia bisnis.</p>
+                
+                <p>Sebagai generasi yang tumbuh bersama teknologi, saya menyadari bahwa kombinasi antara <strong>pengetahuan bisnis</strong> dan <strong>keterampilan digital</strong> adalah kunci sukses di masa depan. Jurusan Bisnis Digital memberikan saya kesempatan untuk mempelajari bagaimana memanfaatkan platform digital, e-commerce, social media marketing, analitik data, dan inovasi teknologi untuk menciptakan serta mengembangkan usaha yang modern dan kompetitif.</p>
+                
+                <p>Saya bercita-cita menjadi seorang <strong>wirausahawan digital</strong> yang tidak hanya menguasai aspek teknis, tetapi juga memahami strategi pemasaran, manajemen keuangan digital, serta perilaku konsumen online. Dengan latar belakang ini, saya yakin bisa membantu memajukan perekonomian digital Indonesia, menciptakan lapangan kerja baru, dan berkontribusi dalam transformasi digital UMKM.</p>
+                
+                <p>Selain itu, jurusan ini sangat relevan dengan tren global saat ini di mana hampir semua perusahaan beralih ke sistem digital. Saya ingin menjadi bagian dari perubahan positif itu dan membangun bisnis yang berkelanjutan dengan memanfaatkan teknologi terkini. 🚀</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            © 2025 - Azran Fathan Nasution | 7243250008 | Bisnis Digital
+        </div>
+    </div>
+</body>
+</html>
